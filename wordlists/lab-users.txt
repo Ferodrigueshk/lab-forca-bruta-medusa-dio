@@ -1,0 +1,11 @@
+msfadmin
+password
+admin
+123456
+12345
+qwerty
+toor
+user
+service
+postgres
+guest
