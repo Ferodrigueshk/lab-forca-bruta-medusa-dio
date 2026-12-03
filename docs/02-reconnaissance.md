@@ -46,7 +46,8 @@ nobody
 
 3. Construção das Wordlists Direcionadas
 Em vez de utilizar dicionários massivos que geram ruído excessivo e latência na rede isolada, os usuários descobertos na etapa de enumeração foram salvos na wordlist customizada do projeto:
- **Arquivo de Usuários:** [wordlists/lab-users.txt](../wordlists/lab-users.txt)
+ **Arquivo de Usuários:** `wordlists/lab-users.txt`
+
 Objetivo: Servir como entrada controlada tanto para os testes de força bruta quanto para o cenário de Password Spraying no protocolo SMB, reduzindo falsos negativos causados por contas inexistentes.
 4. Validação da Aplicação Web (DVWA)
 Paralelamente, verificou-se a disponibilidade da aplicação Damn Vulnerable Web Application (DVWA) via navegador no Kali Linux (http://192.168.56.102/dvwa):
