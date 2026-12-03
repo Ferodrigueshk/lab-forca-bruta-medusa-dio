@@ -35,3 +35,16 @@ Para validar a exposição do serviço, utilizou-se o módulo `ftp` da ferrament
 # Sintaxe aplicada conforme demonstrado nas aulas do laboratório:
 medusa -h 192.168.56.102 -U ../wordlists/lab-users.txt -P ../wordlists/lab-passwords.txt -M ftp -t 4 -f
 
+3. Validação de Acesso e Evidência
+Após a identificação das credenciais válidas pela ferramenta, realizou-se a validação manual por meio do cliente FTP nativo do Kali Linux para confirmar a autenticidade do resultado (eliminando falsos positivos):
+
+ftp 192.168.56.102
+# Inserir usuário e senha validados -> Confirmar resposta "230 Login successful."
+
+
+Evidência Capturada
+4. Impacto e Recomendações Imediatas
+Impacto: O comprometimento de credenciais FTP permite leitura, modificação ou exfiltração de arquivos hospedados no servidor e, dependendo das permissões do usuário, pode servir como ponto de apoio para movimentação lateral.
+Mitigação Principal: Desativar o serviço FTP tradicional e migrar para SFTP (sobre SSH) ou FTPS (FTP sobre TLS), combinados com o Fail2Ban para bloquear automaticamente IPs após falhas consecutivas de login.
+➡️ Próximo passo: 04 — Avaliação da Aplicação Web (DVWA)
+
