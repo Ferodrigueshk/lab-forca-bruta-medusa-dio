@@ -46,5 +46,7 @@ Evidência Capturada
 4. Impacto e Recomendações Imediatas
 Impacto: O comprometimento de credenciais FTP permite leitura, modificação ou exfiltração de arquivos hospedados no servidor e, dependendo das permissões do usuário, pode servir como ponto de apoio para movimentação lateral.
 Mitigação Principal: Desativar o serviço FTP tradicional e migrar para SFTP (sobre SSH) ou FTPS (FTP sobre TLS), combinados com o Fail2Ban para bloquear automaticamente IPs após falhas consecutivas de login.
+
+
 ➡️ Próximo passo: 04 — Avaliação da Aplicação Web (DVWA)
 
